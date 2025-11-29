@@ -54,7 +54,11 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+Logical Model (prompt 1&2): Please see the ERD diagram attached.
+
+AS for handling customer addresses, there are two ways to handle changes when a customer moves:
+1- Option_A (Overwrite): We can simply update the existing address fields in the customer record. It's simple and saves spaces but we may lose all history.
+2- Option_B (History): I created a seperate table (customer_address_history) to track every addresses a customer has had. I used effective_date and end_date to know which address aws active during a specific time period.
 ```
 
 ***
